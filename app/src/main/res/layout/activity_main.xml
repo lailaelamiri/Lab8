@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FDF6EE">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Thread Atelier"
+            android:textSize="26sp"
+            android:textColor="#5C3D2E"
+            android:fontFamily="serif"
+            android:layout_marginBottom="2dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Android · Threads &amp; AsyncTask"
+            android:textSize="11sp"
+            android:textColor="#B89E8A"
+            android:letterSpacing="0.08"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Status card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="#FFF9F4"
+            android:padding="14dp"
+            android:layout_marginBottom="10dp">
+
+            <View
+                android:id="@+id/candleFlicker"
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="10dp"
+                android:background="#D4A68A"/>
+
+            <TextView
+                android:id="@+id/whisperScroll"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Waiting for your instruction, quiet as an empty canvas."
+                android:textSize="13sp"
+                android:textColor="#8C6A55"
+                android:textStyle="italic"
+                android:lineSpacingMultiplier="1.5"/>
+        </LinearLayout>
+
+        <!-- Progress bar -->
+        <ProgressBar
+            android:id="@+id/silkRibbon"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="3dp"
+            android:max="100"
+            android:progress="0"
+            android:progressTint="#C4613C"
+            android:progressBackgroundTint="#EDE0D4"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Image frame -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:background="#FFF9F4"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/tapestryFrame"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:layout_gravity="center"
+                android:src="@mipmap/ic_launcher"
+                android:contentDescription="Payload"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom|end"
+                android:layout_margin="8dp"
+                android:text="PAYLOAD"
+                android:textSize="9sp"
+                android:textColor="#C8B4A0"
+                android:letterSpacing="0.1"/>
+        </FrameLayout>
+
+        <!-- Two buttons side by side -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <Button
+                android:id="@+id/btnSummonThread"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:text="✦  Fetch the image\n(Thread)"
+                android:textSize="12sp"
+                android:textColor="#5C3D2E"
+                android:fontFamily="serif"
+                android:textStyle="italic"
+                android:backgroundTint="#FFF9F4"/>
+
+            <Button
+                android:id="@+id/btnForgeAsync"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                android:text="◎  Heavy calculation\n(AsyncTask)"
+                android:textSize="12sp"
+                android:textColor="#5C3D2E"
+                android:fontFamily="serif"
+                android:textStyle="italic"
+                android:backgroundTint="#FFF9F4"/>
+        </LinearLayout>
+
+        <!-- Toast button -->
+        <Button
+            android:id="@+id/btnBreathCheck"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="◇  Show Toast — prove the UI breathes"
+            android:textSize="12sp"
+            android:textColor="#5C3D2E"
+            android:fontFamily="serif"
+            android:textStyle="italic"
+            android:backgroundTint="#FFF9F4"/>
+
+    </LinearLayout>
+</ScrollView>
